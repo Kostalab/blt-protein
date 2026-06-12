@@ -19,7 +19,6 @@ from bytelatent.data.iterators.abstract_iterator import (
     PydanticIteratorState,
     StatefulIterator,
 )
-from bytelatent.preprocess.preprocess_entropies import get_id_key, get_text
 
 logger = getLogger(__name__)
 
@@ -68,6 +67,34 @@ def maybe_truncate_string(text: str, max_length: int):
         return text
     else:
         return text[:max_length] + "..."
+
+
+def get_id_key(doc: dict) -> str:
+    if "sample_id" in doc:
+        return "sample_id"
+    elif "title" in doc:
+        return "title"
+    elif "qid" in doc:
+        return "qid"
+    elif "paper_id" in doc:
+        return "paper_id"
+    elif "path" in doc:
+        return "path"
+    elif "url" in doc:
+        return "url"
+    elif "id" in doc:
+        return "id"
+    else:
+        raise ValueError(f"Could not find an id key from: {doc.keys()}")
+
+
+def get_text(doc: dict):
+    if "text" in doc:
+        return doc["text"]
+    elif "content" in doc:
+        return doc["content"]
+    else:
+        raise ValueError(f"Could not find a text key from: {doc.keys()}")
 
 
 class ArrowFileIterator(StatefulIterator):

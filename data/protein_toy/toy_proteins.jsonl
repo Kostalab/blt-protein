@@ -1,0 +1,3 @@
+{"fasta_header": "toy_001 minimal repeated acidic peptide", "sample_id": "toy_001", "source_file": "data/protein_toy/toy_proteins.fasta", "text": "ACDEAACCDDEE"}
+{"fasta_header": "toy_002 low-complexity polar segment", "sample_id": "toy_002", "source_file": "data/protein_toy/toy_proteins.fasta", "text": "SSSSGGGGNNNNQQQQ"}
+{"fasta_header": "toy_003 ambiguous residue smoke test", "sample_id": "toy_003", "source_file": "data/protein_toy/toy_proteins.fasta", "text": "MXXACDUOZB"}

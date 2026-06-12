@@ -1,0 +1,6 @@
+>toy_001 minimal repeated acidic peptide
+ACDEAACCDDEE
+>toy_002 low-complexity polar segment
+SSSSGGGGNNNNQQQQ
+>toy_003 ambiguous residue smoke test
+MXXACDUOZB
